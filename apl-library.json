@@ -1,0 +1,18 @@
+{
+  "name": "impacket",
+  "version": "1.0.0",
+  "title": "مكتبة impacket للغة APL",
+  "description": "بروتوكولات الشبكات الأمنية. كلمات عربية للغة APL تلف حزمة impacket.",
+  "entry": "impacket_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "impacket"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "impacket"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-impacket"
+}
